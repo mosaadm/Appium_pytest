@@ -1,0 +1,1 @@
+{"uuid": "f68596d3-a0e2-45a7-bb17-f5eaca5f056e", "children": ["99a69f5d-0b35-4839-a189-4d26ea4ba203"], "befores": [{"name": "setup_emulator", "status": "passed", "start": 1762890706655, "stop": 1762890711709}], "afters": [{"name": "setup_emulator::0", "status": "passed", "start": 1762890711712, "stop": 1762890714013}], "start": 1762890706655, "stop": 1762890714013}

@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "appium_pytest"
+version = "0.1.0"
+description = "Appium pytest framework"
+authors = ["m.mosaad1991@gmail.com"]
+packages = [
+  { include = "src" }
+]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<4.0"
+appium-python-client = "^4.0.0"
+
+[tool.poetry.group.dev]
+optional = false
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.0"
+pytest-xdist = "^3.0"
+pytest-html = "^3.2"
+pytest-repeat = "*"
+python-dotenv = "^1.0"
+allure-pytest = "^2.15.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

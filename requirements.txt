@@ -1,0 +1,6 @@
+pytest>=7.0
+appium-python-client>=4.0.0
+pytest-xdist
+pytest-html
+python-dotenv
+pytest-repeat

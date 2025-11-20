@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"A tiny Appium test that will be skipped when APPIUM_SERVER_URL is not set.","58","test_appium_smoke","tests","2025-11-11","passed","2025-11-11","","test_sample","",""
